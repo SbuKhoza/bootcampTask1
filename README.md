@@ -64,7 +64,7 @@ Note: The webpage does not use JavaScript at this stage. It is a static user int
 
 1. Download or clone this repository:
    ```bash
-   git clone https://github.com/your-username/contact-form-ui.git
+   git clone https://github.com/SbuKhoza/bootcampTask1.git
    ```
 2. Open the folder in your code editor.
 3. Place the `Stepup2.png` image inside the `assets/` directory.
